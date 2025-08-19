@@ -1,0 +1,36 @@
+.details {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.details h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.details p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+
+.group-toggles {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.group-toggles button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.group-toggles button:hover {
+  background: #ccc;
+}

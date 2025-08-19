@@ -1,0 +1,5 @@
+<div class="card">
+  <h4>{{ contact.name }}</h4>
+  <p>{{ contact.phone }}</p>
+  <span *ngIf="contact.groups.includes('Favourites')">⭐</span>
+</div>

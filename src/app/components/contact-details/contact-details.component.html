@@ -1,0 +1,22 @@
+<div class="details">
+  <h2>{{ contact.name }}</h2>
+  <p>📞 {{ contact.phone }}</p>
+  <p>📧 {{ contact.email }}</p>
+  <p>👤 {{ contact.gender }}</p>
+  <p>🏠 {{ contact.address }}</p>
+
+  <div class="group-toggles">
+    <button (click)="toggle('Favourites')">
+      {{ isInGroup('Favourites') ? 'Unfavourite' : 'Mark as Favourite' }}
+    </button>
+    <button (click)="toggle('Family')">
+      {{ isInGroup('Family') ? 'Remove from Family' : 'Add to Family' }}
+    </button>
+    <button (click)="toggle('Friends')">
+      {{ isInGroup('Friends') ? 'Remove from Friends' : 'Add to Friends' }}
+    </button>
+    <button (click)="toggle('Classmates')">
+      {{ isInGroup('Classmates') ? 'Remove from Classmates' : 'Add to Classmates' }}
+    </button>
+  </div>
+</div>

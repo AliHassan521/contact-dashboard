@@ -1,0 +1,7 @@
+<div class="contact-list">
+  <app-contact-card
+    *ngFor="let c of contacts"
+    [contact]="c"
+    (click)="selectContact(c)">
+  </app-contact-card>
+</div>
